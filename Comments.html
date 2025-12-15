@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">My Digital Portfolio</div>
+            <ul>
+                <li><a href="index.html">Homepage</a></li>
+                <li><a href="biodata.html">My Biodata</a></li>
+                <li><a href="portfolio.html">My Portfolio</a></li>
+                <li><a href="video.html">My Video</a></li>
+                <li><a href="comments.html" class="active">Your Comments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="contact-form-section">
+            <h2>Leave a Comment or Get in Touch</h2>
+            <p>Use the form below to send me your feedback or inquiries.</p>
+
+            <form action="submit_comment.php" method="POST" class="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email (Optional):</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="topic">Topic:</label>
+                    <select id="topic" name="topic">
+                        <option value="comment">General Comment</option>
+                        <option value="feedback">Website Feedback</option>
+                        <option value="project">Project Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">Your Message/Comment:</label>
+                    <textarea id="comment" name="comment" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </section>
+
+        <section id="social-links">
+            <h2>Connect with Me</h2>
+            <p>You can also find me on these platforms:</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/sandra-mae-edward-b36389296" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/SandraMae" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+			
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sandra Mae Edward. All Rights Reserved.</p>
+    </footer>
+	<script src="javascript/script.js"></script>
+</body>
+</html>
